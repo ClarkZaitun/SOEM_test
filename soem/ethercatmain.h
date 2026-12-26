@@ -390,7 +390,7 @@ PACKED_END
 /** EtherCAT主站上下文结构体，所有ecx函数都引用此结构 */
 struct ecx_context
 {
-   /** 端口引用，可能包含冗余端口 */
+   /** 端口引用，包含冗余端口 */
    ecx_portt      *port;
    /** 从站列表引用 */
    ec_slavet      *slavelist;
